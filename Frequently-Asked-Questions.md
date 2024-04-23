@@ -9,6 +9,8 @@ This server follows the [Uncletopia Rulesets/Settings](https://uncletopia.com/wi
 * Round start explosive jumping patch is unable to be added so it got disabled for now.
 * Moderations are only done when necessary (e.g. Excessive harassment, attacks, discrimination/racism and hate speech, etc.)
 * Uses standard Vote Menu system rather than relying of third-party scripts
+* Sprays are allowed again for everyone.
+* sv_pure is set back to 0(Community server defaults).
 * Additional TF2 Comp Fixes patch has been applied.
 
 Except things mentioned above, everything else follows Valve Official Server and Uncletopia Rulesets and Settings.
