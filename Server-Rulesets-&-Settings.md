@@ -3,7 +3,7 @@ Server Rulesets and Settings are inspired from [Uncletopia Server Rulesets and S
 * Random Crits are disabled.
 * Random bullet spread and fall damages are disabled.
 * (NEW!) Rick May statues are no longer visible to everyone.
-* Rotation is fixed to [All Maps](https://uncletopia.com/wiki/maps_all).
+* (NEW!) Rotation is fixed to [All Maps](https://uncletopia.com/wiki/maps_all).
 * Classes are limited to 3 players maximum per class.
 * Over 150 pings for 1 minutes will now get you kicked. This change only applies when there is 20 or more players on the server.
 * Sprays are disabled to prevent inappropriate sprays.
